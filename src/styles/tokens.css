@@ -1,0 +1,25 @@
+:root {
+  /* FOODORA Design Tokens */
+  --color-warm-cream: #F5E9D8;
+  --color-cream-soft: #FAF4EB;
+  --color-terracotta: #D97843;
+  --color-terracotta-dark: #B85E2F;
+  --color-coffee-brown: #49352C;
+  --color-coffee-muted: #766056;
+  --color-sage-green: #A9B79A;
+  --color-sage-dark: #4B6142;
+  --color-warm-white: #FFFDF9;
+  --color-soft-yellow: #E8B86D;
+  --color-dusty-coral: #DDA69A;
+
+  /* Typography */
+  --font-heading: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  --font-body: "Inter", system-ui, -apple-system, sans-serif;
+  --font-editorial: "DM Serif Display", Georgia, serif;
+
+  /* Tactile, subtle elevation (no heavy artificial shadows) */
+  --shadow-soft: 0 4px 20px -6px rgba(73, 53, 44, 0.08);
+  --shadow-card-hover: 0 14px 28px -10px rgba(73, 53, 44, 0.14);
+  --glass-bg: rgba(255, 253, 249, 0.93);
+  --glass-border: rgba(73, 53, 44, 0.1);
+}

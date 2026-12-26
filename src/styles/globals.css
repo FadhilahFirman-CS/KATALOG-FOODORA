@@ -1,0 +1,43 @@
+@import "tailwindcss";
+@import "./tokens.css";
+@import "./motion.css";
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: var(--font-body);
+    color: var(--color-coffee-brown);
+    background-color: var(--color-warm-cream);
+  }
+
+  body {
+    margin: 0;
+    overflow-x: hidden;
+    -webkit-font-smoothing: antialiased;
+    background-color: var(--color-warm-cream);
+  }
+
+  h1, h2, h3, h4 {
+    font-family: var(--font-heading);
+    color: var(--color-coffee-brown);
+  }
+}
+
+.font-editorial {
+  font-family: var(--font-editorial);
+}
+
+.glass-accent {
+  background: var(--glass-bg);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border-bottom: 1px solid var(--glass-border);
+}
+
+.scrollbar-hide {
+  scrollbar-width: none;
+}
+
+.scrollbar-hide::-webkit-scrollbar {
+  display: none;
+}

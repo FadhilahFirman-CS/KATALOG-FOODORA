@@ -1,0 +1,90 @@
+@keyframes softFloat {
+  0%, 100% {
+    transform: translate3d(0, 0, 0);
+  }
+  50% {
+    transform: translate3d(0, -10px, 0);
+  }
+}
+
+@keyframes gentleTilt {
+  0%, 100% {
+    transform: translate3d(0, 0, 0) rotate(-2deg);
+  }
+  50% {
+    transform: translate3d(0, 8px, 0) rotate(2deg);
+  }
+}
+
+.animate-float-slow {
+  animation: softFloat 5.5s ease-in-out infinite;
+}
+
+.animate-tilt-slow {
+  animation: gentleTilt 6.5s ease-in-out infinite;
+}
+
+@keyframes steamRise {
+  0% {
+    opacity: 0;
+    transform: translate3d(0, 10px, 0) scaleY(0.85);
+  }
+  35% {
+    opacity: 0.65;
+  }
+  70% {
+    opacity: 0.45;
+  }
+  100% {
+    opacity: 0;
+    transform: translate3d(3px, -22px, 0) scaleY(1.12);
+  }
+}
+
+@keyframes particleDrift {
+  0%, 100% {
+    opacity: 0.25;
+    transform: translate3d(0, 0, 0) scale(0.9);
+  }
+  50% {
+    opacity: 0.75;
+    transform: translate3d(4px, -14px, 0) scale(1.15);
+  }
+}
+
+.animate-steam-1 {
+  animation: steamRise 2.6s ease-in-out infinite;
+}
+
+.animate-steam-2 {
+  animation: steamRise 2.6s ease-in-out 0.65s infinite;
+}
+
+.animate-steam-3 {
+  animation: steamRise 2.6s ease-in-out 1.3s infinite;
+}
+
+.animate-particle {
+  animation: particleDrift 4.2s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .animate-float-slow,
+  .animate-tilt-slow,
+  .animate-steam-1,
+  .animate-steam-2,
+  .animate-steam-3,
+  .animate-particle {
+    animation: none !important;
+  }
+
+  *, *::before, *::after {
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+  }
+}

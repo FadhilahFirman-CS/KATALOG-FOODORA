@@ -1,0 +1,19 @@
+id,name,category,reference_price_range_idr,verified_price_idr,variants,description,image_url,image_license_verified,price_status,overall_status,notes
+bku-01,Es Kopi Susu Gula Aren,Specialty Coffee,13000 - 15000,,Ice|Hot,Espresso dengan susu segar dan gula aren khas Bento Kopi.,,false,NEEDS CONFIRMATION,IMAGE MISSING,Konfirmasi harga terbaru UNNES & foto berizin
+bku-02,Caffe Latte / Coffee Milk,Specialty Coffee,12000 - 18000,,Ice|Hot,Perpaduan espresso dan susu steamed atau dingin.,,false,NEEDS CONFIRMATION,IMAGE MISSING,Konfirmasi nama persis & harga terbaru UNNES
+bku-03,Americano,Specialty Coffee,10000 - 15000,,Ice|Hot,Seduhan espresso dengan air mineral panas atau dingin.,,false,NEEDS CONFIRMATION,IMAGE MISSING,Konfirmasi harga terbaru UNNES & foto berizin
+bku-04,Kopi Tubruk,Specialty Coffee,5000 - 10000,,Hot,Kopi tradisional seduh langsung bergaya klasik.,,false,NEEDS CONFIRMATION,IMAGE MISSING,Konfirmasi harga terbaru UNNES & foto berizin
+bku-05,Matcha,Matcha & Refreshers,13000 - 18000,,Ice|Hot,Minuman non-kopi rasa matcha dengan susu creamy.,,false,NEEDS CONFIRMATION,IMAGE MISSING,Konfirmasi harga terbaru UNNES & foto berizin
+bku-06,Red Velvet,Matcha & Refreshers,13000 - 18000,,Ice|Hot,Minuman susu creamy rasa red velvet.,,false,NEEDS CONFIRMATION,IMAGE MISSING,Konfirmasi harga terbaru UNNES & foto berizin
+bku-07,Cokelat / Choco Series,Matcha & Refreshers,13000 - 16000,,Ice|Hot,Minuman cokelat pekat dengan pilihan varian rasa.,,false,NEEDS CONFIRMATION,IMAGE MISSING,Konfirmasi varian spesifik & harga terbaru UNNES
+bku-08,Lychee Tea / Lemon Tea,Matcha & Refreshers,5000 - 15000,,Ice|Hot,Teh segar dengan perisa buah leci atau lemon.,,false,NEEDS CONFIRMATION,IMAGE MISSING,Konfirmasi varian teh & harga terbaru UNNES
+bku-09,Rice Bowl Ayam Teriyaki,Comfort Mains,15000 - 22000,,Regular,Nasi hangat dengan potongan ayam saus teriyaki.,,false,NEEDS CONFIRMATION,IMAGE MISSING,Konfirmasi harga terbaru UNNES & foto berizin
+bku-10,Nasi Ayam Geprek,Comfort Mains,15000 - 20000,,Sedang|Pedas|Extra Pedas,Nasi hangat dengan ayam krispi geprek dan sambal pedas.,,false,NEEDS CONFIRMATION,IMAGE MISSING,Konfirmasi harga terbaru UNNES & foto berizin
+bku-11,Nasi Ayam Sambal Matah,Comfort Mains,15000 - 22000,,Sedang|Pedas,Nasi hangat dengan ayam goreng/katsu dan sambal matah segar.,,false,NEEDS CONFIRMATION,IMAGE MISSING,Konfirmasi harga terbaru UNNES & foto berizin
+bku-12,Nasi Goreng,Comfort Mains,12000 - 20000,,Tidak Pedas|Sedang|Pedas,Nasi goreng hangat porsi mengenyangkan.,,false,NEEDS CONFIRMATION,IMAGE MISSING,Konfirmasi varian & harga terbaru UNNES
+bku-13,Chicken Katsu,Comfort Mains,15000 - 22000,,Original|Black Pepper,Ayam katsu renyah disajikan dengan nasi dan pilihan saus.,,false,NEEDS CONFIRMATION,IMAGE MISSING,Konfirmasi harga terbaru UNNES & foto berizin
+bku-14,Roti Bakar / Ropang,Bakery & Bites,10000 - 18000,,Cokelat|Keju|Cokelat Keju,Roti panggang hangat dengan beragam pilihan topping manis.,,false,NEEDS CONFIRMATION,IMAGE MISSING,Konfirmasi topping & harga terbaru UNNES
+bku-15,Mendoan,Bakery & Bites,8000 - 15000,,Original,Tempe mendoan hangat disajikan dengan sambal kecap.,,false,NEEDS CONFIRMATION,IMAGE MISSING,Konfirmasi harga terbaru UNNES & foto berizin
+bku-16,Kentang Goreng (French Fries),Bakery & Bites,10000 - 18000,,Original,Kentang goreng renyah pendamping nongkrong.,,false,NEEDS CONFIRMATION,IMAGE MISSING,Konfirmasi harga terbaru UNNES & foto berizin
+bku-17,Pisang Crispy,Bakery & Bites,10000 - 16000,,Cokelat Keju,Pisang goreng krispi dengan taburan topping manis.,,false,NEEDS CONFIRMATION,IMAGE MISSING,Konfirmasi harga terbaru UNNES & foto berizin
+bku-18,Mix Platter,Bakery & Bites,15000 - 20000,,Regular,Kombinasi sosis nugget dan kentang goreng untuk berbagi.,,false,NEEDS CONFIRMATION,IMAGE MISSING,Konfirmasi harga terbaru UNNES & foto berizin
